@@ -1,0 +1,284 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Prata&display=swap");
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #fff5e8;
+    background-color: #21102c;
+    background-image: url("imagens/SOTR_web-bg.jpg");
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: "Lato", Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.65;
+}
+
+.cabecalho,
+.conteudo,
+.rodape {
+    width: min(1080px, 92%);
+    margin: 0 auto;
+}
+
+.cabecalho {
+    padding: 32px 0 20px;
+    border-bottom: 1px solid #efc43b;
+}
+
+.logo-saga {
+    display: block;
+    width: min(480px, 85%);
+    margin: 0 auto 24px;
+}
+
+.logo-saga img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+a {
+    color: #f8d669;
+    text-underline-offset: 4px;
+}
+
+a:hover {
+    color: #fff5e8;
+}
+
+a:focus-visible {
+    outline: 2px solid #f8d669;
+    outline-offset: 4px;
+}
+
+.menu a {
+    display: inline-block;
+    padding: 6px 2px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.menu a[aria-current="page"] {
+    color: #fff5e8;
+    border-bottom: 2px solid #efc43b;
+}
+
+.abertura {
+    padding: 52px 16px 36px;
+    text-align: center;
+    text-shadow: 0 2px 6px #160c1e;
+}
+
+.abertura p {
+    max-width: 640px;
+    margin: 12px auto 20px;
+}
+
+h1,
+h2,
+h3,
+h4,
+.subtitulo {
+    font-family: "Prata", Georgia, serif;
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+h1 {
+    margin: 0;
+    font-size: clamp(1.65rem, 5vw, 2.5rem);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+h2 {
+    margin: 0 0 16px;
+    color: #f8d669;
+    font-size: clamp(1.4rem, 3vw, 1.85rem);
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+
+h4 {
+    font-size: 1.05rem;
+}
+
+.subtitulo {
+    color: #f8d669;
+    font-size: clamp(1rem, 3vw, 1.35rem);
+}
+
+.bloco {
+    margin-bottom: 24px;
+    padding: clamp(18px, 4vw, 32px);
+    border: 1px solid #9a7547;
+    border-radius: 10px;
+    background-color: rgba(23, 10, 32, 0.9);
+}
+
+.bloco p:last-child,
+.cartao p:last-child {
+    margin-bottom: 0;
+}
+
+.grade {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.cartao {
+    padding: 20px;
+    border: 1px solid #775271;
+    border-radius: 8px;
+    background-color: #301a3b;
+}
+
+.cartao h3,
+.cartao h4 {
+    margin-top: 0;
+    color: #f8d669;
+}
+
+.acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.botao {
+    display: inline-block;
+    padding: 10px 18px;
+    border: 1px solid #efc43b;
+    border-radius: 5px;
+    background-color: #efc43b;
+    color: #21102c;
+    font-weight: 700;
+    text-decoration: none;
+    text-shadow: none;
+}
+
+.botao:hover {
+    background-color: #ffe18a;
+    color: #21102c;
+}
+
+.tabela-responsiva {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    padding-bottom: 12px;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid #775271;
+    text-align: left;
+    vertical-align: top;
+}
+
+thead {
+    background-color: #3f2351;
+    color: #f8d669;
+}
+
+video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 6px;
+    background-color: #100a15;
+}
+
+audio {
+    display: block;
+    width: 100%;
+    max-width: 440px;
+    margin-top: 20px;
+}
+
+blockquote {
+    margin: 16px 0;
+    padding: 10px 16px;
+    border-left: 3px solid #efc43b;
+    background-color: #301a3b;
+    font-style: italic;
+}
+
+blockquote p {
+    margin: 0;
+}
+
+.rodape {
+    padding: 20px 0 32px;
+    border-top: 1px solid #efc43b;
+    text-align: center;
+}
+
+.rodape p {
+    margin: 0 0 6px;
+}
+
+@media (max-width: 640px) {
+    body {
+        background-attachment: scroll;
+    }
+
+    .grade {
+        grid-template-columns: 1fr;
+    }
+
+    .abertura {
+        padding-top: 36px;
+    }
+}
+.perfil-autora {
+    display: grid;
+    grid-template-columns: minmax(0, 240px) minmax(0, 1fr);
+    align-items: start;
+    gap: 24px;
+}
+
+.foto-autora {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #9a7547;
+    border-radius: 8px;
+}
+
+@media (max-width: 640px) {
+    .perfil-autora {
+        grid-template-columns: 1fr;
+    }
+
+    .foto-autora {
+        max-width: 240px;
+        margin: 0 auto;
+    }
+}
