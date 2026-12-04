@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALUNO: ICARO NUNES NEPOMUCENO</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #475569;
+      --accent: #0f4c81;
+      --accent-soft: #e0edf7;
+      --border: #dce3ec;
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.7;
+      color: var(--text);
+      background-color: var(--bg);
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    header.student-banner {
+      background: linear-gradient(135deg, #0f4c81, #1d6fa5);
+      color: #ffffff;
+      padding: 1.5rem 2rem;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      margin-bottom: 1.75rem;
+    }
+
+    header.student-banner h1 {
+      margin: 0;
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    article.qa-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem 2rem;
+      box-shadow: var(--shadow);
+    }
+
+    article.qa-card h2 {
+      margin: 0 0 0.85rem;
+      font-size: 1.2rem;
+      line-height: 1.4;
+      color: var(--accent);
+      border-bottom: 2px solid var(--accent-soft);
+      padding-bottom: 0.5rem;
+    }
+
+    article.qa-card h3 {
+      margin: 1.25rem 0 0.5rem;
+      font-size: 1.02rem;
+      color: #0f172a;
+    }
+
+    article.qa-card p {
+      margin: 0 0 0.85rem;
+    }
+
+    article.qa-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    article.qa-card ul {
+      list-style: none;
+      margin: 0 0 0.85rem;
+      padding: 0;
+    }
+
+    article.qa-card li {
+      margin-bottom: 0.45rem;
+      padding-left: 0.25rem;
+    }
+
+    .source {
+      margin-top: 1rem;
+      padding-top: 0.65rem;
+      border-top: 1px dashed var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+      word-break: break-word;
+    }
+
+    .source a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .source a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 1rem 0.75rem 2.5rem;
+      }
+
+      header.student-banner,
+      article.qa-card {
+        padding: 1.15rem 1.25rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+
+      article.qa-card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+
+      header.student-banner {
+        background: #0f4c81;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="student-banner">
+      <h1>ALUNO: ICARO NUNES NEPOMUCENO</h1>
+    </header>
+
+    <main>
+      <article class="qa-card">
+        <h2>O que é CI/CD e qual é o seu objetivo?</h2>
+        <p>O propósito da abordagem de CI/CD, sigla em inglês para integração e entrega/implantação contínuas, é otimizar e acelerar o ciclo de vida de desenvolvimento de software. A integração contínua (CI) é a prática de integrar, de forma automática e frequente, mudanças a um repositório de código-fonte compartilhado. Já a implantação e/ou entrega contínua (CD) é um processo em duas etapas relacionado a integração, teste e entrega de mudanças no código. A entrega contínua é quase uma implantação automática em produção, enquanto a implantação contínua implica em automaticamente lançar atualizações no ambiente de produção.</p>
+        <p class="source">Fonte: <a href="https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd" target="_blank" rel="noopener noreferrer">https://www.redhat.com/pt-br/topics/devops/what-is-ci-cd</a></p>
+      </article>
+
+      <article class="qa-card">
+        <h2>Quais são os benefícios da CI/CD?</h2>
+        <p>A integração, entrega e implantação contínuas (CI/CD) são técnicas que implementam os ideais do DevOps com objetivo geral de acelerar o processo de entrega de software de valor aos usuários sem comprometer sua qualidade.</p>
+        <p>Com CI/CD, as mudanças de código são conduzidas através de um pipeline automatizado que lida com as tarefas repetitivas do build, testes e implantação e avisa sobre quaisquer problemas encontrados.</p>
+        <p class="source">Fonte: <a href="https://www.dio.me/articles/quais-sao-os-beneficios-da-cicd" target="_blank" rel="noopener noreferrer">https://www.dio.me/articles/quais-sao-os-beneficios-da-cicd</a></p>
+      </article>
+
+      <article class="qa-card">
+        <h2>Quais são as diferenças entre integração contínua (CI) e entrega contínua (CD)?</h2>
+        <p>Integração Contínua (CI) e Entrega Contínua (CD) são dois conceitos relacionados ao desenvolvimento de software, mas não são a mesma coisa. CI lida principalmente com a construção, teste, compilação e integração de alterações no código, enquanto CD lida com a implantação dessas alterações no ambiente de produção.</p>
+        <p class="source">Fonte: <a href="https://payproglobal.com/pt/respostas/o-que-e-integracao-continua-e-entregacontinua/" target="_blank" rel="noopener noreferrer">https://payproglobal.com/pt/respostas/o-que-e-integracao-continua-e-entregacontinua/</a></p>
+      </article>
+
+      <article class="qa-card">
+        <h2>Como o CI/CD pode melhorar a qualidade do software?</h2>
+        <p>Melhor qualidade de software. Os pipelines de CI/CD priorizam os testes contínuos de código e software, permitindo que bugs e vulnerabilidades sejam detectados no início do processo de desenvolvimento e que os desenvolvedores entreguem código de maior qualidade.</p>
+        <p class="source">Fonte: <a href="https://www.ibm.com/think/topics/ci-cd" target="_blank" rel="noopener noreferrer">https://www.ibm.com/think/topics/ci-cd</a></p>
+      </article>
+
+      <article class="qa-card">
+        <h2>Como o CI/CD pode melhorar a colaboração entre os desenvolvedores?</h2>
+        <p>Maior transparência. Painéis de CI/CD e ciclos de feedback contínuos ajudam a garantir que as equipes de DevOps tenham acesso a todas as informações de que precisam, sempre, melhorando a transparência e a responsabilidade.</p>
+        <p class="source">Fonte: <a href="https://www.ibm.com/think/topics/ci-cd" target="_blank" rel="noopener noreferrer">https://www.ibm.com/think/topics/ci-cd</a></p>
+      </article>
+
+      <article class="qa-card">
+        <h2>Como o controle de versão está relacionado ao CI/CD?</h2>
+        <p>O controle de versão é o ponto de partida e a base de todo pipeline de CI/CD (Integração Contínua e Entrega/Implantação Contínua). Na prática, ele registra cada alteração feita no projeto e serve como o gatilho que inicia builds, testes e deploys automáticos.</p>
+      </article>
+
+      <article class="qa-card">
+        <h2>Quais ferramentas e tecnologias são comumente usadas em uma implementação de CI/CD?</h2>
+
+        <h3>Orquestração e Automação de Pipelines (CI/CD)</h3>
+        <ul>
+          <li>● GitHub Actions, GitLab CI/CD e Azure DevOps: plataformas muito usadas para rodar fluxos de build, teste e deploy integrados ao repositório de código.</li>
+          <li>● Jenkins, TeamCity e CircleCI: servidores de automação flexíveis para pipelines personalizados e fluxos complexos.</li>
+          <li>● Bitbucket Pipelines e Bamboo: opções alinhadas ao ecossistema Atlassian (como Jira e Confluence).</li>
+          <li>● AWS CodePipeline e Google Cloud Build: soluções nativas de nuvem para integrar builds e deploys com serviços cloud.</li>
+        </ul>
+
+        <h3>Controle de Versão e GitOps</h3>
+        <ul>
+          <li>● Git (hospedado em plataformas como GitHub, GitLab ou Bitbucket) é a base para rastrear alterações e disparar pipelines automaticamente.</li>
+          <li>● GitOps e entrega contínua em clusters (como Weave Flux, Spinnaker ou Tekton Pipelines) ajudam a automatizar e auditar implantações, especialmente em ambientes nativos de nuvem e Kubernetes.</li>
+        </ul>
+
+        <h3>Testes Automatizados e Qualidade</h3>
+        <ul>
+          <li>● Testes unitários e de integração: frameworks como JUnit, Mockito e Testcontainers validam o código antes da publicação.</li>
+          <li>● Testes de interface e API: ferramentas como Selenium, Cypress e Postman automatizam verificações de ponta a ponta.</li>
+        </ul>
+
+        <h3>Contêineres, Infraestrutura e Segurança (DevSecOps)</h3>
+        <ul>
+          <li>● Docker e Kubernetes: empacotam aplicações em imagens padronizadas e gerenciam a execução e escalabilidade nos ambientes.</li>
+          <li>● Infraestrutura como Código (IaC) e automação (como Ansible Automation Platform): provisionam e configuram ambientes de forma repetível.</li>
+          <li>● Práticas de segurança (DevSecOps): incluem gerenciamento de segredos, controle de acesso e checagens automatizadas ao longo do pipeline (shift left e shift right).</li>
+        </ul>
+
+        <p class="source">Fonte: <a href="https://www.atlassian.com/br/devops/devops-tools/cicd-tools" target="_blank" rel="noopener noreferrer">https://www.atlassian.com/br/devops/devops-tools/cicd-tools</a></p>
+      </article>
+
+      <article class="qa-card">
+        <h2>O que é o Git e por que é usado em desenvolvimento de software?</h2>
+        <p>O Git é um sistema de controle de versão distribuído, o que significa que um clone local do projeto é um repositório de controle de versão completo. Esses repositórios locais totalmente funcionais facilitam o trabalho offline ou remotamente. Os desenvolvedores confirmam seu trabalho localmente e sincronizam a cópia do repositório com a cópia no servidor. Esse paradigma difere do controle de versão centralizado em que os clientes devem sincronizar o código com um servidor antes de criar novas versões de código.</p>
+        <p class="source">Fonte: <a href="https://learn.microsoft.com/pt-br/devops/develop/git/what-is-git" target="_blank" rel="noopener noreferrer">https://learn.microsoft.com/pt-br/devops/develop/git/what-is-git</a></p>
+      </article>
+
+      <article class="qa-card">
+        <h2>Como o Git difere de outros sistemas de controle de versão?</h2>
+        <p>O Git se diferencia de sistemas tradicionais (como o SVN e o CVS) principalmente por ser distribuído, permitir trabalhar offline com o histórico completo e tornar a criação e o merge de branches bem mais leves e comuns no dia a dia.</p>
+        <p class="source">Fonte: <a href="https://git-scm.com/book/ms/v2/Getting-Started-About-Version-Control" target="_blank" rel="noopener noreferrer">https://git-scm.com/book/ms/v2/Getting-Started-About-Version-Control</a></p>
+      </article>
+
+      <article class="qa-card">
+        <h2>O que é um repositório do Git?</h2>
+        <p>Um repositório do Git (ou repo) é a pasta de um projeto rastreada pelo Git, onde ficam guardados os arquivos do código e todo o histórico de versões e alterações feitas ao longo do tempo. Ele funciona como o "arquivo histórico" completo do projeto, permitindo voltar atrás em mudanças, testar ideias em paralelo e trabalhar em equipe sem bagunçar o código principal.</p>
+        <p class="source">Fonte: <a href="https://aws.amazon.com/pt/what-is/repo/" target="_blank" rel="noopener noreferrer">https://aws.amazon.com/pt/what-is/repo/</a></p>
+      </article>
+
+      <article class="qa-card">
+        <h2>Quais são os principais comandos do Git que são usados com mais frequência?</h2>
+        <ul>
+          <li>● git init — Cria um novo repositório Git ou reinicia um existente no diretório atual.</li>
+          <li>● git clone — Copia um repositório existente (incluindo histórico e versões) para o seu computador.</li>
+          <li>● git status — Mostra arquivos modificados, não rastreados e preparados para commit.</li>
+          <li>● git add — Envia alterações para a área de preparação (staging area).</li>
+          <li>● git commit — Salva um instantâneo das alterações preparadas no repositório local.</li>
+          <li>● git push — Envia commits locais para o repositório remoto (como no GitHub).</li>
+          <li>● git pull — Busca alterações do remoto e já as mescla no branch atual.</li>
+          <li>● git branch — Lista, cria ou exclui branches do repositório.</li>
+          <li>● git merge — Junta alterações de um branch em outro.</li>
+          <li>● git log — Exibe o histórico de commits (ID, autor, data e mensagem).</li>
+        </ul>
+        <p class="source">Fonte: <a href="https://www.datacamp.com/pt/blog/git-commands" target="_blank" rel="noopener noreferrer">https://www.datacamp.com/pt/blog/git-commands</a></p>
+      </article>
+
+      <article class="qa-card">
+        <h2>O que é um commit no Git?</h2>
+        <p>Commit é um recurso que permite que os desenvolvedores salvem todas as alterações feitas nos arquivos de código da ramificação. O GitHub permite que os desenvolvedores, ao fazerem o commit das alterações, descrevam as novas alterações que introduziram no código. Quando os desenvolvedores descrevem as alterações, isso permite que os membros da equipe estejam cientes delas e dos motivos pelos quais elas foram feitas.</p>
+        <p class="source">Fonte: <a href="https://aws.amazon.com/pt/what-is/repo/" target="_blank" rel="noopener noreferrer">https://aws.amazon.com/pt/what-is/repo/</a></p>
+      </article>
+
+      <article class="qa-card">
+        <h2>O que é um branch no Git e como ele é usado?</h2>
+        <p>Branching é o processo de criar uma cópia do repositório no GitHub. Por padrão, um repositório do GitHub tem uma ramificação principal que contém os códigos-fonte e os arquivos originais que os desenvolvedores enviam inicialmente. Se precisarem modificar uma parte específica do código, eles criam uma ramificação que contém uma cópia completa dos arquivos de código e rotulam essa ramificação adequadamente.</p>
+        <p class="source">Fonte: <a href="https://aws.amazon.com/pt/what-is/repo/" target="_blank" rel="noopener noreferrer">https://aws.amazon.com/pt/what-is/repo/</a></p>
+      </article>
+
+      <article class="qa-card">
+        <h2>O que é um merge no Git e como é realizado?</h2>
+        <p>Merge é um processo do GitHub que aplica as alterações confirmadas à ramificação principal. Isso é feito quando os colaboradores analisam e aprovam as alterações com commit. Em seguida, eles invocam a solicitação de merge no GitHub, que inicia uma série de verificações antes de fazer merge das alterações no código original.</p>
+        <p class="source">Fonte: <a href="https://aws.amazon.com/pt/what-is/repo/" target="_blank" rel="noopener noreferrer">https://aws.amazon.com/pt/what-is/repo/</a></p>
+      </article>
+
+      <article class="qa-card">
+        <h2>O que é um conflito de merge no Git e como ele é resolvido?</h2>
+        <p>Um conflito de merge no Git acontece quando duas ramificações (branches) têm alterações conflitantes no mesmo ponto do histórico e o Git não consegue decidir sozinho qual versão manter. Não é um erro grave nem perda de código — é apenas um aviso de que o Git precisa da sua decisão humana para combinar as mudanças.</p>
+        <p>Para resolver um conflito de merge no Git, comece rodando git status no terminal para identificar exatamente quais arquivos estão com problemas. Abra esses arquivos no seu editor de código e procure pelos marcadores de conflito: o bloco entre &lt;&lt;&lt;&lt;&lt;&lt;&lt; e ======= mostra as alterações da sua branch atual, enquanto o trecho entre ======= e &gt;&gt;&gt;&gt;&gt;&gt;&gt; mostra o código que está vindo da outra branch. Escolha qual versão deve prevalecer (ou combine as duas), apague completamente as linhas com esses símbolos de marcação e salve o arquivo. Em seguida, volte ao terminal, marque os arquivos corrigidos usando git add . e conclua o processo com git commit para registrar a mesclagem — ou, se preferir cancelar tudo e voltar ao estado anterior, basta executar git merge --abort.</p>
+        <p class="source">Fonte: <a href="https://www.atlassian.com/br/git/tutorials/using-branches/merge-conflicts" target="_blank" rel="noopener noreferrer">https://www.atlassian.com/br/git/tutorials/using-branches/merge-conflicts</a></p>
+      </article>
+
+      <article class="qa-card">
+        <h2>O que é o GitHub e como ele se relaciona com o Git?</h2>
+        <p>O GitHub é uma plataforma na nuvem para hospedar projetos de código, gerenciar versões e colaborar em equipe, construída sobre o Git, que é o sistema de controle de versão instalado no seu computador para registrar e organizar alterações nos arquivos.</p>
+        <p class="source">Fonte: <a href="https://www.alura.com.br/artigos/o-que-e-git-github" target="_blank" rel="noopener noreferrer">https://www.alura.com.br/artigos/o-que-e-git-github</a></p>
+      </article>
+
+      <article class="qa-card">
+        <h2>Quais são algumas melhores práticas para trabalhar com o Git em equipes de desenvolvimento?</h2>
+        <p>Trabalhar bem com o Git em equipe passa por manter o código modular, o histórico legível e o fluxo previsível. A ideia central é fazer pequenas alterações incrementais, dividindo novidades ou correções em partes simples de testar e reverter sem afetar o restante da funcionalidade — o que também reduz a chance de conflitos de integração e facilita desfazer mudanças caso surja algum problema.</p>
+        <p>Ligado a isso, vale manter commits atômicos, ou seja, agrupar apenas alterações ligadas a uma única tarefa ou contexto (como separar uma refatoração da criação de um recurso novo), tornando revisões e reversões mais limpas e sem efeitos colaterais indesejados.</p>
+        <p>Também é fundamental desenvolver usando branches para isolar o trabalho em andamento do código estável da branch principal, além de definir uma estratégia de gerenciamento de branches clara para a equipe — como fluxo centralizado, branches de recursos, GitFlow ou branches pessoais — e alinhar o processo com todos.</p>
+        <p>Por fim, escrever mensagens de commit descritivas, começando com verbo no presente no imperativo e explicando o propósito da mudança de forma autossuficiente, ajuda a deixar o valor de cada alteração evidente no histórico. Complementar esse ciclo com revisões de código (incluindo pessoas de outras áreas ou stakeholders quando houver impacto em segurança ou domínio específico) acelera o feedback, melhora a qualidade do código e favorece a troca de conhecimento no time.</p>
+        <p class="source">Fonte: <a href="https://about.gitlab.com/pt-br/topics/version-control/version-control-best-practices/" target="_blank" rel="noopener noreferrer">https://about.gitlab.com/pt-br/topics/version-control/version-control-best-practices/</a></p>
+      </article>
+    </main>
+  </div>
+</body>
+</html>
